@@ -1,1 +1,40 @@
-
+USER-1: Student Registration
+Given: The student is on the registration page.
+When: The student enters valid details and submits the form.
+Then: The system creates a new student account.
+USER-2: Secure Student Login
+Given: The student has a registered account.
+When: The student enters a valid username and password.
+Then: The system allows the student to access the dashboard.
+USER-3: View Upcoming Events
+Given: The student is logged into the system.
+When: The student opens the upcoming events page.
+Then: The system displays a list of upcoming events.
+USER-4: Register for an Event
+Given: The student is logged in and event registration is open.
+When: The student clicks the register button.
+Then: The system successfully saves the student's registration.
+USER-5: Admin Adds New Events
+Given: The admin is logged into the system.
+When: The admin enters valid event details and submits the form.
+Then: The system creates a new event.
+USER-6: Admin Approves Student Participation
+Given: Students have submitted event registration requests.
+When: The admin opens the participation page.
+Then: The system displays pending registration requests.
+USER-7: Faculty Coordinator Views Participation Reports
+Given: The faculty coordinator is logged into the system.
+When: The coordinator opens the reports section.
+Then: The system displays student participation reports.
+USER-8: View Event Details
+Given: The student is logged into the system.
+When: The student selects an event.
+Then: The system displays complete event details.
+USER-9: Receive Event Notifications
+Given: The student has an account in the system.
+When: The admin publishes a new event.
+Then: The system sends an event notification to the student.
+USER-10: Cancel Event Registration
+Given: The student has registered for an event.
+When: The student clicks the cancel registration button.
+Then: The system starts the cancellation process.
